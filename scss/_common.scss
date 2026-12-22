@@ -1,0 +1,162 @@
+.logo {
+ 
+position: relative;
+ 
+font-weight: 800;
+font-size: toRem(29);
+padding-left: 12px;
+color: #fff;
+  text-transform: uppercase;
+
+  &::before {
+   
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: toRem(3);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #fa9021; // твій помаранчевий акцент
+    //box-shadow: 0 0 10px rgba(250, 131, 5, 0.7);
+  }
+}
+
+//----------------------------button orange rounded-------------------------
+.button-orange--rounded{
+    font-weight: 500;
+font-size: toRem(16);
+color: #fff;
+border-radius: toRem(40);
+//background: linear-gradient(92.48deg, #fa8305 1.52%, #fb9e3c 117.45%);
+@include adaptiv-prop(padding-inline, 29, 11);
+@include adaptiv-prop(padding-block, 14, 8);
+
+position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color:  #fa9021;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.574),
+      transparent
+    );
+    transform: skewX(-25deg);
+    transition: left 1.2s ease;
+    pointer-events: none;
+  }
+
+  &:hover::before {
+    left: 140%;
+  }
+  &:active{
+    transform: translateY(2px);
+    box-shadow: 0 5px 5px 2px rgba(223, 132, 80, 0.434);
+  }
+}
+
+
+
+
+
+//----------------------------button orange acute angles-------------------------
+.button-orange--acute{
+    font-weight: 400;
+
+font-size: toRem(13);
+color: #fff;
+border-radius: toRem(6);
+//background: linear-gradient(92.48deg, #fa8305 1.52%, #fb9e3c 117.45%);
+@include adaptiv-prop(padding-inline, 27, 11);
+@include adaptiv-prop(padding-block, 10, 8);
+
+position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color:  #fa9021;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.574),
+      transparent
+    );
+    transform: skewX(-25deg);
+    transition: left 1.2s ease;
+    pointer-events: none;
+  }
+
+  &:hover::before {
+    left: 140%;
+  }
+  &:active{
+    transform: translateY(2px);
+     box-shadow: 0 5px 5px 2px rgba(223, 132, 80, 0.434);
+  }
+}
+//-----------------------------------button black-------------------------------------
+.button-black{
+    font-family: "Rubik", sans-serif;
+font-weight: 500;
+font-size: toRem(20);
+color: #fff;
+background-color: rgba(255, 255, 255, 0.11);
+border-radius: 10px;
+@include adaptiv-prop(padding-inline, 30, 21);
+@include adaptiv-prop(padding-block, 10, 8);
+ cursor: pointer;
+  transition: all 0.3s;
+position: relative;
+overflow: hidden;
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.574),
+      transparent
+    );
+    transform: skewX(-25deg);
+    transition: left 1.2s ease;
+    pointer-events: none;
+  }
+
+  &:hover::before {
+    left: 140%;
+  }
+  &:active{
+    transform: translateY(2px);
+     box-shadow: 0 5px 3px 2px rgba(211, 209, 207, 0.434);
+  }
+}

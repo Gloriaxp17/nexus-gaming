@@ -1,11 +1,14 @@
 @use "sass:math";
 
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,200,300,regular,500,600,700,800,900);
+@import url(https://fonts.googleapis.com/css?family=Rubik:300,regular,500,600,700,800,900);
+
 $maxWidth: 1440;
 $minWidth: 320;
 
 // Кольори — ДО імпортів, щоб усі паршали (_common, _header тощо) їх бачили
-$mainGreenColor: #25523b;
-$greyTextColor: #939393;
+$mainOrangeColor:  #fa9021;
+$blackBackgroundColor: #020100;
 
 // 1. Функція для конвертації пікселів у REM
 @function rem($px) {
@@ -47,11 +50,12 @@ html {
   }
 }
 
-@import "_fonts.scss";
+
 @import "_common.scss";
 @import "_header.scss";
 
 body {
-  font-family: "Montserrat", sans-serif;
-  color: $mainGreenColor;
+  font-family: "Poppins", sans-serif;
+  background-color: $blackBackgroundColor;
+  color: #fff;
 }
