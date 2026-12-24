@@ -1,0 +1,105 @@
+.footer {
+    min-width: 0;
+font-weight: 400;
+@include adaptiv-font(16,14);
+line-height: 1.4;
+color: #fff;
+		&__upper {
+		}
+
+		&__lower {
+		}
+
+		&__lower-line {
+            width: 100%;
+            border: 0.80px solid #d2d2d2;
+		}
+
+		&__lower-copyright {
+            font-weight: 400;
+font-size: 13px;
+@include adaptiv-prop(padding-block, 30, 12);
+text-align: center
+		}
+}
+.upper-footer {
+    min-width: 0;
+     max-width: toRem(1250);
+            padding-inline: toRem(15);
+            margin:0 auto;
+            @include adaptiv-prop(margin-bottom,63, 20);
+display: grid;
+@include adaptiv-prop(gap, 78, 12);
+//grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+		&__item {
+            min-width: 0;
+              display: grid;
+                  @include adaptiv-prop(gap,12, 8);
+		}
+
+		&__logo {
+                  @include adaptiv-prop(margin-bottom,8, 2);
+            @include adaptiv-font(24,22);
+            &::before {
+                width: toRem(10);
+                height: toRem(10);
+                padding-left: toRem(12);
+            }
+		}
+
+		&__text {
+		}
+
+		&__nexus {
+		}
+
+		&__title {
+            font-weight: 500;
+@include adaptiv-font(17,15);
+@include adaptiv-prop(margin-bottom,8, 2);
+		}
+
+		&__list {
+                  display: grid;
+                  @include adaptiv-prop(gap,12, 8);
+		}
+
+		&__link {
+            transition: all 0.3s;
+		}
+
+		&__tel {
+            transition: all 0.3s;
+		}
+
+		&__social-item {
+                  min-width: 0;
+           display: flex;
+           align-items: flex-end;
+           @include adaptiv-prop(gap, 16, 12);
+          
+		}
+
+		&__social-link {
+             width: toRem(34);
+height: toRem(34);
+background-color: #fff;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+transition: all 0.3s;
+padding: toRem(10);
+		}
+}
+@media (any-hover: hover) {
+    .upper-footer__social-link:hover{
+        background-color: $mainOrangeColor;
+    }
+    .upper-footer__link:hover,
+    .upper-footer__tel:hover{
+        color: $mainOrangeColor;
+    }
+
+}

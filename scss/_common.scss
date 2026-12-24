@@ -3,8 +3,8 @@
 position: relative;
  
 font-weight: 800;
-font-size: toRem(29);
-padding-left: 12px;
+@include adaptiv-font(29,26);
+padding-left: 15px;
 color: #fff;
   text-transform: uppercase;
 
@@ -14,8 +14,8 @@ color: #fff;
     position: absolute;
     left: 0;
     bottom: toRem(3);
-    width: 10px;
-    height: 10px;
+    width: 13px;
+    height: 13px;
     border-radius: 50%;
     background-color: #fa9021; // твій помаранчевий акцент
     //box-shadow: 0 0 10px rgba(250, 131, 5, 0.7);

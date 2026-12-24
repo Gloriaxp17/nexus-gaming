@@ -1,0 +1,268 @@
+.hero {
+
+		&__container {
+            display: flex;
+            position: relative;
+            height: 100svh;
+            max-width: toRem(1176);
+            padding-inline: toRem(15);
+            //overflow: hidden;
+            margin:0 auto;
+            @include adaptiv-prop(margin-bottom,130, 30);
+            gap: 10px;
+		}
+&__img-background {
+              @include adaptiv-prop(width,442, 130);
+            position: absolute;
+            top: 0;
+            right: 12%;
+            //height: 100%;
+aspect-ratio: 442/761;
+object-fit: cover;
+		}
+// 		&__background {
+//             max-width: 50%;
+//            display: flex;
+//            align-items: flex-start;
+//            justify-content: space-between;
+//             gap: toRem(15);
+//              @include adaptiv-prop(margin-top,200, 30);
+       
+            
+// 		}
+
+		
+
+// 		&__company-icon {
+//             min-width: 50px;
+//             max-width: toRem(100);
+//             object-fit: contain;
+//             width: 100%;
+//             height: 100%;
+// flex-shrink: 1;
+// 		}
+
+// 		&__company-icon--unity {
+//             justify-self: flex-end;
+           
+// 		}
+&__background {
+    max-height: toRem(220);
+  width: 50%;
+  display: flex;
+  align-items: start; // усі іконки по центру по вертикалі
+  justify-content: space-between;
+  gap: toRem(15);
+  @include adaptiv-prop(margin-top, 200, 30);
+}
+
+&__company-icon {
+  min-width: 0; // щоб не розпирало flex-контейнер на вузьких екранах
+  max-width: toRem(100);
+  width: 100%;
+  height: auto; // зберігає пропорції іконки без зайвої висоти
+  object-fit: contain;
+  flex-shrink: 1;
+
+  // Якщо цю іконку треба трохи опустити вниз відносно інших:
+  &--unity {
+    //transform: translateY(toRem(24)); 
+     align-self: flex-end;
+  }
+}
+		&__company-icon--cry {
+		}
+
+		&__company-icon--unreal {
+		}
+
+		&__info {
+              @include adaptiv-prop(margin-top, 83,75);
+            display: flex;
+            flex-direction: column;
+            flex-basis: 46%;
+            @include adaptiv-prop(gap, 50,25);
+            align-items: flex-start;
+            justify-content: center;
+            //height: 100%;
+		}
+
+		&__name {
+            font-weight: 700;
+@include adaptiv-font(20,18);
+line-height: 1.3;
+color: $mainOrangeColor;
+		}
+
+		&__title {
+            font-weight: 700;
+@include adaptiv-font(50,25);
+line-height: 1.3;
+color: #fff;
+		}
+
+		&__text {
+            font-weight: 500;
+@include adaptiv-font(16,14);
+line-height: 1.6;
+color: #fff;
+		}
+
+		&__button {
+		}
+}
+ @media (max-width:767.98px) {
+   
+    .hero__container{
+        flex-direction: column;
+         background-color: rgba(0, 0, 0, 0.519);
+    }
+    .hero__info{
+        flex-basis: 100%;
+        justify-content: flex-start;
+        
+    }
+    .hero__company-icon--unity {
+            align-self: center;
+		}
+        .hero__background{
+              width: 100%;
+              margin-top: 0;
+              
+        }
+ }
+ //--------------------------------------------------trend---------------------------------------
+ .trend {
+
+		&__container {
+                   max-width: toRem(1176);
+            padding-inline: toRem(15);
+            margin:0 auto;
+            @include adaptiv-prop(margin-bottom,83, 35);
+		}
+
+		&__header {
+                  display: flex;
+                  align-items: center;
+                  justify-content: space-between;
+                  gap: 10px;
+flex-wrap: wrap;
+  @include adaptiv-prop(margin-bottom,57, 25);
+		}
+
+		&__title {
+                  font-weight: 700;
+@include adaptiv-font(31, 25);
+line-height: 1.4;
+
+		}
+		&__main {   
+                  //display: flex;               
+  //flex-wrap: wrap;
+  //align-items: stretch; 
+  //justify-content: center;
+  @include adaptiv-prop(gap, 47, 15);
+  display: grid;
+                  grid-template-columns: repeat(auto-fit , minmax(150px , 1fr));
+		}
+
+		&__card {
+                  max-width: 300px;
+                  
+                  display: flex;
+                  flex-direction: column;
+                  align-items: stretch;
+                  gap: 10px;
+                  font-weight: 500;
+@include adaptiv-font(22, 18);
+line-height: 1.4;
+		}
+
+		&__image {
+                  aspect-ratio: 251 /277;
+                  //max-width: 300px;
+                  object-fit: cover;
+                  width: 100%;
+                  @include adaptiv-prop(margin-bottom,30, 5);
+		}
+
+		&__name {
+                  flex-grow: 1;
+		}
+
+		&__followers {
+                  margin-top: auto; 
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+		}
+}
+//---------------------------------------crafted----------------------------------------------------
+
+
+.crafted {
+
+		&__container {
+                   max-width: toRem(1176);
+            padding-inline: toRem(15);
+            margin:0 auto;
+            @include adaptiv-prop(margin-bottom,73, 25);
+		}
+
+		&__title {
+                  font-weight: 600;
+@include adaptiv-font(35, 22);
+line-height: 1.4;
+text-align: center;
+ @include adaptiv-prop(margin-bottom,73, 25);
+		}
+
+		&__name {
+                  font-weight: 600;
+@include adaptiv-font(30, 20);
+line-height: 1.4;
+max-width: 50%;
+ @include adaptiv-prop(margin-bottom,33, 23);
+		}
+
+		&__text {
+                  font-weight: 400;
+@include adaptiv-font(16, 14);
+line-height: 1.4;
+max-width: 50%;
+		}
+
+		&__image-box {
+                  display: flex;
+                  flex-direction: column;
+                  margin-top: toRem(-30);
+		}
+
+		&__background {
+                 align-self: flex-end;
+transform: translateX(-50%);
+@include adaptiv-prop(width,196, 123);
+		}
+
+		&__image {
+                  position: relative;
+                  z-index: 2;
+                  aspect-ratio: 1146 / 462;
+                 border-radius: 5px;
+max-width: 1146px;
+object-fit: cover;
+		}
+}
+@media (max-width:900px) {
+      .crafted__name,
+      .crafted__text{
+            max-width: 100%;
+      }
+      .crafted__background {
+              
+transform: translateY(20%);
+
+		}
+}
+
+

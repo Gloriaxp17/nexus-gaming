@@ -1,15 +1,15 @@
 "use strict";
 //---------------------------blur-header-background-------------------------------
-// const header = document.querySelector('.header__container');
+const header = document.querySelector('.header');
 
-// if (header) {
-//     const toggleHeaderScroll = () => {
-//         header.classList.toggle('is-scrolled', window.scrollY > 40);
-//     };
+if (header) {
+    const toggleHeaderScroll = () => {
+        header.classList.toggle('is-scrolled', window.scrollY > 40);
+    };
 
-//     toggleHeaderScroll(); // перевіряємо одразу при завантаженні сторінки
-//     window.addEventListener('scroll', toggleHeaderScroll, { passive: true });
-// }
+    toggleHeaderScroll(); // перевіряємо одразу при завантаженні сторінки
+    window.addEventListener('scroll', toggleHeaderScroll, { passive: true });
+}
 
 //----------------------------------------burger-menu--------------------------------------------------
 

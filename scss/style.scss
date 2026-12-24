@@ -53,9 +53,12 @@ html {
 
 @import "_common.scss";
 @import "_header.scss";
+@import "_home.scss";
+@import "_footer.scss";
 
 body {
   font-family: "Poppins", sans-serif;
   background-color: $blackBackgroundColor;
   color: #fff;
+ 
 }

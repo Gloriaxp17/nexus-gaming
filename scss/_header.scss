@@ -1,8 +1,13 @@
+.header.is-scrolled{
+  background-color: $blackBackgroundColor;
+}
 .header {
-position: relative;
+  position: fixed;
+width: 100%;
 z-index: 50;
 		&__container {
             max-width: toRem(1340);
+            
             padding-inline:toRem(15) ;
             margin:0 auto;
             display: flex;
@@ -108,9 +113,10 @@ transition: all 0.3s;
         
     
         .menu__list{
-          
+          background-color: $blackBackgroundColor;
 
 
+min-height: 100svh;
 flex-direction: column;
 flex-wrap: nowrap;
 align-items: center;
